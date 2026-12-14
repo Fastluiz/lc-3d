@@ -62,7 +62,9 @@ section{padding:64px 0}
 .cartao:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,58,125,.18)}
 .cartao .topo{height:170px;display:flex;align-items:center;justify-content:center;font-size:4rem;background:linear-gradient(135deg,#eaf4ff,#d9efff);position:relative}
 .cartao .topo img{width:100%;height:100%;object-fit:cover}
-.cartao .tag{position:absolute;top:12px;left:12px;background:var(--azul);color:#fff;font-size:.7rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.5px}
+.cartao .topo img.alt{position:absolute;inset:0;opacity:0;animation:trocaFoto 9s ease-in-out infinite}
+@keyframes trocaFoto{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
+.cartao .tag{position:absolute;top:12px;left:12px;z-index:2;background:var(--azul);color:#fff;font-size:.7rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.5px}
 .cartao .corpo{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .cartao h3{color:var(--azul);font-size:1.05rem}
 .cartao p{color:var(--slate);font-size:.9rem;flex:1}
@@ -163,7 +165,7 @@ footer .btn{padding:9px 16px;font-size:.85rem}
       </div>
 
       <div class="cartao">
-        <div class="topo"><img src="assets/Foto%20-%20Personalizados%201.jpg" alt="Produtos personalizados impressos em 3D" loading="lazy" /></div>
+        <div class="topo"><img src="assets/Foto%20-%20Personalizados%201.jpg" alt="Produtos personalizados impressos em 3D" loading="lazy" /><img class="alt" style="animation-delay:-2s" src="assets/Foto%20-%20Personalizados%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
         <div class="corpo">
           <h3>Produtos Personalizados</h3>
           <p>Nome, data, tema, presente... se você consegue imaginar, a gente imprime. Perfeito pra presentear quem você ama.</p>
@@ -172,7 +174,7 @@ footer .btn{padding:9px 16px;font-size:.85rem}
       </div>
 
       <div class="cartao">
-        <div class="topo"><img src="assets/Foto%20-%20Chaveiro%201.jpg" alt="Chaveiros impressos em 3D" loading="lazy" /></div>
+        <div class="topo"><img src="assets/Foto%20-%20Chaveiro%201.jpg" alt="Chaveiros impressos em 3D" loading="lazy" /><img class="alt" style="animation-delay:-5s" src="assets/Foto%20-%20Chaveiro%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
         <div class="corpo">
           <h3>Chaveiros</h3>
           <p>Chaveiros em vários tamanhos e cores, com nome, logo ou personagem. Leve e resistente, ideal pra chaveiro, mochila ou presente.</p>
@@ -181,7 +183,16 @@ footer .btn{padding:9px 16px;font-size:.85rem}
       </div>
 
       <div class="cartao">
-        <div class="topo"><img src="assets/Foto%20-%20Action%20Figure%201.jpg" alt="Action figures impressas em 3D" loading="lazy" /></div>
+        <div class="topo"><img src="assets/Foto%20-%20Chaveiro%20Personalizado%201.jpg" alt="Chaveiros personalizados impressos em 3D" loading="lazy" /><img class="alt" style="animation-delay:-8s" src="assets/Foto%20-%20Chaveiro%20Personalizado%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
+        <div class="corpo">
+          <h3>✨ Chaveiros Personalizados</h3>
+          <p>Com o seu nome, frase ou desenho exclusivo. Um presente único, feito sob medida só pra você.</p>
+          <a class="btn" href="https://wa.me/5518981416674?text=Olá!%20👋%20Quero%20um%20Chaveiro%20Personalizado%20✨">Consultar no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="cartao">
+        <div class="topo"><img src="assets/Foto%20-%20Action%20Figure%201.jpg" alt="Action figures impressas em 3D" loading="lazy" /><img class="alt" style="animation-delay:-7s" src="assets/Foto%20-%20Action%20Figure%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
         <div class="corpo">
           <h3>Action Figures &amp; Personagens</h3>
           <p>Seus personagens favoritos ganham vida em 3D, com cores vivas e bons detalhes. Do seu jogo, anime ou filme preferido.</p>
@@ -190,7 +201,7 @@ footer .btn{padding:9px 16px;font-size:.85rem}
       </div>
 
       <div class="cartao">
-        <div class="topo"><img src="assets/Foto%20-%20Brinquedos%20Sensoriais%201.jpg" alt="Brinquedos sensoriais impressos em 3D" loading="lazy" /></div>
+        <div class="topo"><img src="assets/Foto%20-%20Brinquedos%20Sensoriais%201.jpg" alt="Brinquedos sensoriais impressos em 3D" loading="lazy" /><img class="alt" style="animation-delay:-1s" src="assets/Foto%20-%20Brinquedos%20Sensoriais%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
         <div class="corpo">
           <h3>Brinquedos Sensoriais</h3>
           <p>Peças pensadas para o desenvolvimento infantil: texturas, encaixes e cores que estimulam a curiosidade das crianças.</p>
@@ -199,7 +210,7 @@ footer .btn{padding:9px 16px;font-size:.85rem}
       </div>
 
       <div class="cartao">
-        <div class="topo"><img src="assets/Foto%20-%20Aniversário%201.jpg" alt="Lembrancinhas de aniversário impressas em 3D" loading="lazy" /></div>
+        <div class="topo"><img src="assets/Foto%20-%20Aniversário%201.jpg" alt="Lembrancinhas de aniversário impressas em 3D" loading="lazy" /><img class="alt" style="animation-delay:-6s" src="assets/Foto%20-%20Aniversário%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
         <div class="corpo">
           <h3>Lembrancinhas de Aniversário</h3>
           <p>Lembrancinhas criativas pra deixar a festa inesquecível: chaveiros, miniaturas, medalhas e o que a sua imaginação permitir.</p>
@@ -208,7 +219,7 @@ footer .btn{padding:9px 16px;font-size:.85rem}
       </div>
 
       <div class="cartao">
-        <div class="topo"><img src="assets/Foto%20-%20Articulados%201.jpg" alt="Bonecos articulados impressos em 3D" loading="lazy" /></div>
+        <div class="topo"><img src="assets/Foto%20-%20Articulados%201.jpg" alt="Bonecos articulados impressos em 3D" loading="lazy" /><img class="alt" style="animation-delay:-3s" src="assets/Foto%20-%20Articulados%202.jpg" alt="" aria-hidden="true" loading="lazy" /></div>
         <div class="corpo">
           <h3>🕺 Bonecos Articulados</h3>
           <p>Miniaturas com juntas móveis: braços, pernas e cabeça que se mexem. Pra colecionar, brincar ou presentear.</p>
